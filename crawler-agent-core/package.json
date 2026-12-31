@@ -32,7 +32,7 @@
     "@types/express": "4.17.25",
     "@types/node": "20.19.43",
     "concurrently": "8.2.2",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.7",
     "typescript": "5.9.3"
   },
   "overrides": {
